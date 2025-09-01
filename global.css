@@ -37,3 +37,20 @@ main{
 right{
     text-align: right;
 }
+
+form{
+    max-width: 300px;
+    padding: 2% 5%;
+    box-shadow: 10px 10px 10px whitesmoke;
+    border-radius: 10px;
+    background-color: #d2d3d2;
+}
+
+form > label, input{
+    text-decoration: none;
+    margin: 10px;
+}
+
+form textarea{
+    width: 100%;
+}
